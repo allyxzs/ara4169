@@ -1,0 +1,10 @@
+name: ara4169
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Environmental Enrichment Guide — Interactive guide to pet environmental enrichment with educational guidance, myths vs facts and FAQs (ARA 4169, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4169:
+    main: src/main.cr
